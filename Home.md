@@ -1,7 +1,7 @@
 ## Inicio
 ¡Bienvenido a la wiki del proyecto Pac-Man! Este proyecto es una implementación del clásico juego de Pac-Man, desarrollado como parte de la asignatura de Laboratorio de Desarrollo y Herramientas. Explora esta wiki para obtener detalles sobre el proyecto, cómo funciona, cómo contribuir y mucho más.
 
-Índice
+**Índice**
 
 [Visión General](https://github.com/PaulaDariasSosa/Proyecto_LDH/wiki/_new#visi%C3%B3n-general)
 
