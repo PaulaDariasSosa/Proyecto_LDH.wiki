@@ -1,5 +1,5 @@
 ## Inicio
-¡Bienvenido a la wiki del proyecto Pac-Man! Este proyecto es una implementación del clásico juego de Pac-Man, desarrollado como parte de la asignatura de Laboratorio de Desarrollo y Herramientas. Explora esta wiki para obtener detalles sobre el proyecto, cómo funciona, cómo contribuir y mucho más.
+¡Bienvenido a la wiki del proyecto Pac-Man! Este proyecto es una implementación de un juego estilo Pac-Man en Java. El juego cuenta con tres niveles progresivos de dificultad y se ha desarrollado como parte de la asignatura Laboratorio y Desarrollo de Herramientas. Durante el desarrollo, se han aplicado metodologías de control de dependencias, documentación y análisis de código mediante herramientas como Maven, Doxygen y SonarCloud para mejorar la estructura, calidad y documentación del código.
 
 **Índice**
 
